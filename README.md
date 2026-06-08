@@ -75,7 +75,7 @@ The dashboard helps HR professionals and business leaders gain valuable insights
 
 ### HR Analytics Dashboard
 
-![HR Dashboard](HR_dashboard.png)
+![HR Dashboard](HR dashboard.png)
 
 ---
 
